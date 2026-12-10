@@ -24,12 +24,5 @@ const GAME_TITLES = {
   shapes: "SHAPE ORDER",
   simon: "STILL AWAKE?"
 };
-//closed for maintance//
-document.addEventListener('DOMContentLoaded', () => {
-  const o = document.createElement('div');
-  o.style.cssText = 'position:fixed;inset:0;z-index:99999;background:#111;color:#fff;' +
-    'display:flex;flex-direction:column;align-items:center;justify-content:center;' +
-    'text-align:center;padding:24px;font-family:sans-serif';
-  o.innerHTML = '<h1>Thank you for participating</h1><p>We\'ll be back soon.</p>';
-  document.body.appendChild(o);
+
 });
