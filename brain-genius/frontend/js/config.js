@@ -25,4 +25,4 @@ const GAME_TITLES = {
   simon: "STILL AWAKE?"
 };
 
-);
+
